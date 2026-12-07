@@ -1,24 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ketan Sukhu</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Ketan Sukhu — Aerospace engineering portfolio featuring spacecraft power systems, CFD, rocketry, manufacturing, and robotics.">
+  <title>Ketan Sukhu | Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Welcome</h1>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Ketan Sukhu home"><span class="brand-mark">KS</span><span>KETAN SUKHU<span class="brand-sub">ENGINEERING PORTFOLIO</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#work">Selected work</a><a href="#about">About</a><a href="#skills">Capabilities</a><a href="#certifications">Certifications</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">◐</button>
+    </nav>
   </header>
 
   <main>
-    <p>Ketan Sukhu The Coolest</p>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AEROSPACE ENGINEERING · RPI</div>
+        <h1>Engineering ideas<br><em>into reality.</em></h1>
+        <p class="hero-lede">I’m Ketan Sukhu, an aerospace engineering student focused on the intersection of flight, space systems, fluid dynamics, and hands-on engineering.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="button secondary" href="https://www.linkedin.com/in/ketansuk/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract technical orbital illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="planet"><span></span></div><div class="orbit-label label-a">SYSTEMS / 01</div><div class="orbit-label label-b">AEROSPACE</div>
+        <div class="coordinate">42°43' N<br>73°41' W</div>
+      </div>
+      <div class="hero-foot"><span>PORTFOLIO / 2026</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / PROFILE</div>
+      <div class="intro-content">
+        <h2>Curiosity, precision,<br><span>and a willingness to build.</span></h2>
+        <div class="intro-text"><p>I am an aerospace engineering student at Rensselaer Polytechnic Institute with experience spanning computational fluid dynamics, spacecraft power-system design, composite rocketry, manufacturing, and robotics.</p><p>My engineering approach combines analytical work with practical execution: understanding the system, selecting the right tools, validating results, and communicating clearly across a team.</p><a class="text-link" href="https://www.linkedin.com/in/ketansuk/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="work-section section-wrap" id="work">
+      <div class="section-heading"><div><div class="section-kicker">02 / SELECTED WORK</div><h2>Projects & experience</h2></div><p>A selection of academic, research, team, and independent engineering work.</p></div>
+      <div class="filter-row" id="filters"><button class="filter active" data-filter="All">All work <span>08</span></button><button class="filter" data-filter="Space Systems">Space systems</button><button class="filter" data-filter="Aerodynamics & CFD">Aerodynamics & CFD</button><button class="filter" data-filter="Rocketry">Rocketry</button><button class="filter" data-filter="Manufacturing">Manufacturing</button><button class="filter" data-filter="Robotics">Robotics</button><button class="filter" data-filter="Product Design">Product design</button></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="capabilities section-wrap" id="skills">
+      <div class="section-kicker">03 / CAPABILITIES</div>
+      <div class="cap-grid"><div><h2>Tools are only<br><em>as good as the<br>engineer using them.</em></h2><p class="muted">A practical toolkit developed through coursework, research, team projects, and independent builds.</p></div>
+      <div class="cap-list">
+        <div class="cap-item"><span>01</span><div><h3>Analysis & simulation</h3><p>Siemens Star-CCM+ · Altair FlightStream · Autodesk CFD · XFOIL · OpenVSP · MATLAB · Python · Simulink</p></div></div>
+        <div class="cap-item"><span>02</span><div><h3>Design & engineering</h3><p>Siemens NX · Onshape · CAD modeling · GD&T · Engineering graphics · Systems integration</p></div></div>
+        <div class="cap-item"><span>03</span><div><h3>Manufacturing & fabrication</h3><p>CNC machinery · Manual machining · Welding · Composite fabrication · Prototyping · Test fixtures</p></div></div>
+        <div class="cap-item"><span>04</span><div><h3>Engineering practice</h3><p>Technical documentation · Power budgeting · Aerodynamic loads · Team leadership · Design iteration</p></div></div>
+      </div></div>
+    </section>
+
+    <section class="cert-section section-wrap" id="certifications">
+      <div class="section-heading"><div><div class="section-kicker">04 / CREDENTIALS</div><h2>Certifications</h2></div><p>Selected certificates included in the original portfolio.</p></div>
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+
+    <section class="contact">
+      <div class="section-kicker">05 / GET IN TOUCH</div><h2>Let’s build<br><em>something meaningful.</em></h2><p>Interested in aerospace, propulsion, flight systems, or engineering design? I’d be glad to connect.</p><a class="button light" href="https://www.linkedin.com/in/ketansuk/" target="_blank" rel="noreferrer">Find me on LinkedIn ↗</a>
+      <div class="contact-orbit"></div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 My Website</p>
-  </footer>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">KS</span><span>KETAN SUKHU<span class="brand-sub">AEROSPACE ENGINEERING</span></span></a><span>BUILT FOR THE NEXT FRONTIER.</span><a href="assets/images/original-pages/index.html">ORIGINAL PDF PAGES ↗</a><a href="#home">BACK TO TOP ↑</a></footer>
 
+  <div class="modal" id="projectModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close aria-label="Close project">×</button><div id="modalContent"></div></div></div>
+  <div class="image-viewer" id="imageViewer" aria-hidden="true"><button class="viewer-close" id="viewerClose" aria-label="Close image">×</button><button class="viewer-prev" id="viewerPrev" aria-label="Previous image">←</button><img id="viewerImage" alt=""><button class="viewer-next" id="viewerNext" aria-label="Next image">→</button><div class="viewer-caption" id="viewerCaption"></div></div>
   <script src="script.js"></script>
 </body>
 </html>
