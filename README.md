@@ -1,24 +1,18 @@
 # Ketan Sukhu — Engineering Portfolio
 
-Responsive static portfolio for GitHub Pages, updated with the higher-resolution source PDF.
+A static GitHub Pages portfolio. Upload the contents of this folder to the root of a GitHub repository and enable Pages from the repository's main branch.
 
-## Deploy
-1. Unzip this folder.
-2. Copy its contents into the root of your GitHub repository (`index.html` must be at the root).
-3. Commit and push.
-4. In GitHub, open **Settings → Pages**. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+## Included
+- Responsive portfolio site with project galleries and light/dark theme
+- Relevant engineering coursework listed from the academic transcript (the transcript itself is intentionally not included)
+- Queen Anne’s Revenge final design report PDF
+- Existing project images and original portfolio page images
+- A small footer easter egg that opens the humorous girlfriend-resume PDF
 
-No build step or package manager is required.
+## Files
+- `index.html` — page structure
+- `styles.css` — styling and responsive layout
+- `script.js` — project content and interactions
+- `assets/` — images and linked documents
 
-## Features
-- Responsive layout, project filters, interactive project detail panels, and image lightboxes.
-- Expanded project descriptions and tool lists.
-- Light/dark mode and mobile navigation.
-- Full-resolution images from the updated PDF and a 24-page original-page archive.
-
-## Content notes
-- The Neptune capstone is presented as a nine-person group project. Ketan’s individual responsibility is identified as power-subsystem lead.
-- The group Final Design Report exceeded 100,000 words—longer than *The Hobbit*.
-- FlightStream imagery is assigned to Siemens research; the IREC gallery uses the rocket-construction image.
-
-Edit project text and image mappings in the `DATA` object at the top of `script.js`; edit styles in `styles.css`.
+No build step is required. The site is static HTML, CSS, and JavaScript.

@@ -58,3 +58,6 @@ menu.addEventListener('click',()=>{const opened=nav.classList.toggle('open');men
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
 window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;document.getElementById('scrollProgress').style.width=(max>0?scrollY/max*100:0)+'%';},{passive:true});
 renderProjects();
+
+// A small, intentionally understated portfolio easter egg.
+document.getElementById('easterEgg')?.addEventListener('click',()=>{window.open('assets/documents/girlfriend-resume-easter-egg.pdf','_blank','noopener,noreferrer');});
