@@ -16,3 +16,6 @@ A static GitHub Pages portfolio. Upload the contents of this folder to the root 
 - `assets/` — images and linked documents
 
 No build step is required. The site is static HTML, CSS, and JavaScript.
+
+
+Recent updates: Nautilus-Nemo report title, Angel Owl project, IREC 2026 lineup poster, planned M.Eng. coursework, and a subtle Renaissance-inspired visual palette. The music footer easter egg links to the official League of Legends YouTube audio; the supplied commercial MP3 is not redistributed in the public site.
