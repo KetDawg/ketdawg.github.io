@@ -33,3 +33,14 @@
 
 /* Coursework status labels */
 .course-status{display:inline-block;margin-left:.35rem;padding:.12rem .42rem;border:1px solid rgba(143,91,55,.35);border-radius:999px;color:var(--accent,#8f5b37);font-family:inherit;font-size:.68em;letter-spacing:.02em;white-space:nowrap}.course-note{margin-top:.8rem;color:var(--muted);font-size:.86rem}
+
+
+/* Supplied Renaissance artwork: celestial cosmology in the hero, sunrise study below Profile. */
+.hero{isolation:isolate;background-color:#252d35;background-image:linear-gradient(90deg,#252d35 0%,rgba(37,45,53,.96) 33%,rgba(37,45,53,.48) 68%,rgba(37,45,53,.26) 100%),url("assets/images/renaissance-cosmology-hero.webp");background-size:cover;background-position:center 42%;}
+.hero-grid{z-index:0;pointer-events:none}
+.hero-copy{z-index:2}
+.renaissance-plate{margin:54px 0 0 auto;max-width:430px;padding:12px;background:var(--paper);border:1px solid #b79a6c;box-shadow:0 16px 42px rgba(64,46,26,.13);}
+.renaissance-plate img{display:block;width:100%;height:300px;object-fit:contain;background:#e8deca;}
+.renaissance-plate figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 3px 2px;color:#806b4c;font:9px "DM Mono",monospace;letter-spacing:.12em;}
+@media(max-width:900px){.hero{background-position:58% center;background-image:linear-gradient(90deg,#252d35 0%,rgba(37,45,53,.9) 44%,rgba(37,45,53,.48) 100%),url("assets/images/renaissance-cosmology-hero.webp");}.renaissance-plate{margin:38px auto 0;max-width:390px;}}
+@media(max-width:650px){.hero{background-position:62% center;background-image:linear-gradient(90deg,rgba(37,45,53,.96),rgba(37,45,53,.72)),url("assets/images/renaissance-cosmology-hero.webp");}.renaissance-plate img{height:260px}.renaissance-plate figcaption{font-size:8px;}}
