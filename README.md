@@ -1,21 +1,19 @@
-# Ketan Sukhu — Engineering Portfolio
+# Ketan Anthony Sukhu — Wikipedia-Styled Engineering Portfolio
 
-A static GitHub Pages portfolio. Upload the contents of this folder to the root of a GitHub repository and enable Pages from the repository's main branch.
+A lightweight, static MediaWiki-inspired personal engineering portfolio built for **GitHub Pages**.
 
-## Included
-- Responsive portfolio site with project galleries and light/dark theme
-- Relevant engineering coursework listed from the academic transcript (the transcript itself is intentionally not included)
-- Queen Anne’s Revenge final design report PDF
-- Existing project images and original portfolio page images
-- A small footer easter egg that opens the humorous girlfriend-resume PDF
+## Included Files
 
-## Files
-- `index.html` — page structure
-- `styles.css` — styling and responsive layout
-- `script.js` — project content and interactions
-- `assets/` — images and linked documents
+- `index.html` — Semantic MediaWiki-inspired article structure featuring an engineering infobox, collapsible table of contents, interactive research tabs, education tables, and references.
+- `styles.css` — Classic encyclopedia layout and typography styling (`#eaecf0` / `#f8f9fa` / `#a7d7f9` palette) with responsive mobile rules and clean print formatting.
+- `script.js` — Client-side tab switching for technical case studies (NACA 4412 CFD, Siemens Project Angel Owl, Nautilus-Nemo Neptune Probe, and Ferrari SF90 Composite DRS Wing) and TOC collapse controls.
+- `README.md` — Repository structure and GitHub Pages deployment guide.
 
-No build step is required. The site is static HTML, CSS, and JavaScript.
+## Local Preview & GitHub Pages Deployment
 
-
-Recent updates: Nautilus-Nemo report title, Angel Owl project, IREC 2026 lineup poster, planned M.Eng. coursework, and a subtle Renaissance-inspired visual palette. The music footer easter egg links to the official League of Legends YouTube audio; the supplied commercial MP3 is not redistributed in the public site.
+1. Copy `index.html`, `styles.css`, `script.js`, and `README.md` into the root of your GitHub repository (alongside your existing `assets/` folder).
+2. Open `index.html` directly in any browser to preview locally—no build tools or external dependencies are required.
+3. To publish via GitHub Pages:
+   - Push the updated files to your `main` branch.
+   - Open **Settings → Pages** in your GitHub repository.
+   - Set **Source** to **Deploy from a branch**, select `main` and `/ (root)`, and click **Save**.

@@ -1,61 +1,133 @@
-const DATA = {"projects": [{"id": "capstone", "category": "Space Systems", "title": "Nautilus-Nemo", "eyebrow": "Space Vehicle Design Capstone · Power Subsystem Lead", "summary": "Led the power-subsystem design for a proposed Neptune orbiter and atmospheric probe, coordinating electrical requirements and operating schedules with the wider spacecraft team.", "pages": "2–7", "tags": ["Power systems", "Mission design", "Systems engineering", "Technical writing"], "highlights": ["Selected a 110 W Pu-238 MMRTG as the orbiter’s primary power source and specified two lithium-ion batteries for supplementary storage.", "Worked with the payload team to characterize instrument power draws and account for the atmospheric probe’s four-hour active data-collection requirement.", "Refined the orbiter and probe power budgets, produced power-distribution diagrams, and developed operating schedules for both vehicles.", "Coordinated subsystem loads and mission constraints, including instrument activity, telecommunications windows, mechanism deployment, ADCS operation, and Earth line of sight.", "Compared mission scheduling approaches and developed a three-orbit cycle: science collection, data transmission with partial recharge, and dedicated battery recharge."], "tools": ["Power budgeting", "Subsystem integration", "Mission scheduling", "Technical documentation"], "gallery": [{"src": "assets/images/page-03-image-01.png", "page": 3, "index": 1}, {"src": "assets/images/page-04-image-01.png", "page": 4, "index": 1}, {"src": "assets/images/page-05-image-01.png", "page": 5, "index": 1}, {"src": "assets/images/page-05-image-02.png", "page": 5, "index": 2}, {"src": "assets/images/page-06-image-01.png", "page": 6, "index": 1}, {"src": "assets/images/page-07-image-01.png", "page": 7, "index": 1}, {"src": "assets/images/page-07-image-02.png", "page": 7, "index": 2}, {"src": "assets/images/page-08-image-01.png", "page": 8, "index": 1}]}, {"id": "siemens", "category": "Aerodynamics & CFD", "title": "Angel Owl", "eyebrow": "Siemens UAV Undergraduate Research · 2026", "summary": "Analyzed a Siemens-designed reconnaissance UAV and developed preliminary wing concepts using CFD and vortex-panel aerodynamic tools.", "pages": "8–13", "tags": ["Star-CCM+", "FlightStream", "CFD", "UAV design"], "highlights": ["Built validation workflows for a NACA 0012 airfoil and the ONERA M6 wing, including meshing, initial conditions, boundary conditions, and material properties.", "Compared simulation results against published NASA reference data to verify the setup.", "Generated a mesh of the Angel Owl UAV CAD model and simulated cruise-altitude conditions at 30,000 ft MSL, extracting pressure, pressure coefficient, lift, and drag data.", "Used FlightStream to analyze a preliminary wing CAD model and its 2D airfoil section, producing aerodynamic data and pressure-coefficient contours for the structures team.", "Created an automated workflow to export pressure-coefficient data across wing locations and angles of attack, extending the software’s default output."], "tools": ["Siemens Star-CCM+", "Altair FlightStream", "ParaView", "CAD geometry", "Python automation"], "gallery": [{"src": "assets/images/page-09-image-01.png", "page": 9, "index": 1}, {"src": "assets/images/page-10-image-01.png", "page": 10, "index": 1}, {"src": "assets/images/page-10-image-02.png", "page": 10, "index": 2}, {"src": "assets/images/page-11-image-01.png", "page": 11, "index": 1}, {"src": "assets/images/page-11-image-02.png", "page": 11, "index": 2}, {"src": "assets/images/page-12-image-01.png", "page": 12, "index": 1}, {"src": "assets/images/page-13-image-01.png", "page": 13, "index": 1}, {"src": "assets/images/page-13-image-02.png", "page": 13, "index": 2}, {"src": "assets/images/page-14-image-01.png", "page": 14, "index": 1}]}, {"id": "irec", "category": "Rocketry", "title": "Rensselaer Rocket Society — IREC", "eyebrow": "Structures Subteam · Composite Airframe", "summary": "Contributed to construction of an Intercollegiate Rocket Engineering Competition vehicle as a member of the RPI rocketry structures subteam.", "pages": "14–15", "tags": ["Composite structures", "Fiberglass", "AeroPoxy", "Manufacturing"], "highlights": ["Worked on manufacturing the rocket body tube, coupler tube, and fins.", "Used a fiberglass and AeroPoxy composite construction approach.", "Contributed to the team’s preparation of the vehicle for the IREC competition."], "tools": ["Composite fabrication", "Structures", "Team engineering"], "gallery": [{"src": "assets/images/irec-rocket-launch.webp", "page": "IREC 2026 launch", "index": 1}, {"src": "assets/images/page-14-image-02.png", "page": 14, "index": 2}, {"src": "assets/images/irec-2026-lineup.webp", "page": "IREC 2026 lineup", "index": 3}]}, {"id": "nar", "category": "Rocketry", "title": "NAR Level 1 Certification Rocket", "eyebrow": "Independent Build · “Big John”", "summary": "Designed, assembled, prepared, and successfully flew a personal model rocket to earn an NAR Level 1 certification.", "pages": "15–16", "tags": ["Rocket construction", "Stability", "OpenRocket", "Testing"], "highlights": ["Modified and assembled a commercial rocket kit, including sanding, painting, and installing rail guides.", "Used OpenRocket and other tools to verify center of gravity and center of pressure.", "Prepared the motor and parachute at the launch site, then successfully launched and recovered the rocket."], "tools": ["OpenRocket", "Assembly", "Flight preparation"], "gallery": [{"src": "assets/images/page-15-image-01.png", "page": 15, "index": 1}]}, {"id": "ferrari", "category": "Aerodynamics & CFD", "title": "Ferrari F1 2019 Rear-Wing DRS Analysis", "eyebrow": "Aerospace Structures & Materials · Team Project", "summary": "Generated aerodynamic force estimates for an open and closed Drag Reduction System rear wing so teammates could use the loads in their structural analysis.", "pages": "16–17", "tags": ["Autodesk CFD", "Aerodynamics", "DRS", "Structural loads"], "highlights": ["Worked with a four-person team to study the 2019 Ferrari F1 rear wing in open and closed DRS configurations.", "Sought aerodynamic loads at 88, 120, and 200 mph for the two configurations.", "Evaluated several analysis approaches, moving from XFOIL and OpenVSP to Autodesk CFD after the earlier approaches did not produce usable force estimates.", "Delivered the aerodynamic force data needed by teammates for the structural assessment."], "tools": ["Autodesk CFD", "XFOIL", "OpenVSP", "CAD"], "gallery": [{"src": "assets/images/page-16-image-01.png", "page": 16, "index": 1}, {"src": "assets/images/page-16-image-02.png", "page": 16, "index": 2}]}, {"id": "roofbuddy", "category": "Product Design", "title": "Roof Buddy", "eyebrow": "Inventor’s Studio · Concept & Prototype", "summary": "Co-designed a lateral roofing aid intended to help roofers move heavy shingles across a roof while reducing the need to carry loads over longer distances.", "pages": "18–19", "tags": ["Product design", "CAD", "Prototyping", "Mechanical design"], "highlights": ["Identified a user need with a teammate who had experience in the roofing profession.", "Developed a basic CAD design and built a scaled prototype within the project’s short timeline.", "Demonstrated the prototype’s structural integrity by standing on it while it was moved."], "tools": ["CAD", "Prototyping", "Design iteration"], "gallery": [{"src": "assets/images/page-18-image-01.png", "page": 18, "index": 1}, {"src": "assets/images/page-18-image-02.jpeg", "page": 18, "index": 2}]}, {"id": "lightsaber", "category": "Manufacturing", "title": "Lightsaber Manufacturing Project", "eyebrow": "Engineering Processes · Team of Three", "summary": "Manufactured a scaled lightsaber model while developing practical experience with manual and automated shop equipment.", "pages": "19–20", "tags": ["Machining", "Manufacturing", "GD&T", "Teamwork"], "highlights": ["Worked in a three-person team to manufacture a scaled model based on Luke Skywalker’s lightsaber from the first Star Wars film.", "Used manual lathes and drill presses, a sandblaster, a laser cutter, and CNC equipment.", "Applied prior CNC experience and strengthened understanding of part geometry and precise manufacturing communication."], "tools": ["Manual lathe", "Drill press", "Laser cutting", "CNC machinery"], "gallery": [{"src": "assets/images/page-19-image-01.png", "page": 19, "index": 1}]}, {"id": "steelhawks", "category": "Robotics", "title": "FRC Team 2601 — Steel Hawks", "eyebrow": "Robotics · Manufacturing Lead", "summary": "Spent four years on a high-school FIRST Robotics Competition team, progressing from mechanical work to leading the manufacturing subteam.", "pages": "20–22", "tags": ["FRC", "CNC machining", "Onshape", "Team leadership"], "highlights": ["Contributed to a scissor-lift mechanism during the 2020 season.", "Learned CAD with Onshape and designed mechanisms with teammates during remote schooling.", "Joined the mechanical subteam, learned CNC milling and turning, and manufactured robot components from Lexan and aluminum.", "Led the manufacturing subteam in senior year and taught newer members shop and fabrication skills.", "The team won a competition at MVP Arena in Albany and qualified for the World Championship during the 2022 season."], "tools": ["Onshape", "CNC mill", "Machining", "Manufacturing leadership"], "gallery": [{"src": "assets/images/page-20-image-01.png", "page": 20, "index": 1}, {"src": "assets/images/page-21-image-01.png", "page": 21, "index": 1}]}], "certifications": [{"src": "assets/images/page-22-image-01.png", "page": 22, "index": 1}, {"src": "assets/images/page-23-image-01.jpeg", "page": 23, "index": 1}, {"src": "assets/images/page-23-image-02.png", "page": 23, "index": 2}, {"src": "assets/images/page-24-image-01.png", "page": 24, "index": 1}], "certificationNames": ["STK Level 1 Certification", "NAR Level 1 Certification", "MATLAB Course Completion", "GD&T Certificate"]};
-const grid = document.getElementById('projectGrid');
-const modal = document.getElementById('projectModal');
-const modalContent = document.getElementById('modalContent');
-const viewer = document.getElementById('imageViewer');
-let currentGallery = [], currentImage = 0;
+// Engineering Portfolio Interactive Controller
+const PROJECTS = {
+  naca4412: {
+    title: "NACA 4412 Airfoil CFD Turbulence & Stall Transient Study",
+    meta: "Simcenter STAR-CCM+ &bull; xFoil &bull; ParaView &bull; Python",
+    summary:
+      "Investigated boundary-layer transition, adverse pressure gradient separation, and post-stall hysteresis on a cambered NACA 4412 airfoil across low-to-moderate Reynolds numbers. Validated steady and unsteady RANS predictions against experimental wind-tunnel polars and WebXFOIL benchmarks.",
+    highlights: [
+      "Constructed structured O/C-grid boundary-layer meshes resolving y+ < 1 across suction and pressure surfaces.",
+      "Compared k-omega SST with Gamma-ReTheta transition modeling against fully turbulent closures near alpha_stall.",
+      "Automated Cp distribution extraction, Cl/Cd polar sweeps, and wake velocity deficit profiles in Python and ParaView."
+    ],
+    specs: [
+      { label: "Airfoil Section", value: "NACA 4412 (4% camber at 40% chord, 12% thickness)" },
+      { label: "Primary Solvers", value: "Simcenter STAR-CCM+ (4-MPI), xFoil" },
+      { label: "Regime", value: "Pre-stall linear regime through deep stall transient" },
+      { label: "Asset Hook", value: "assets/naca4412_cp_polar.png (optional)" }
+    ]
+  },
+  angelowl: {
+    title: "Siemens Project Angel Owl — Reconnaissance UAV Aerodynamics",
+    meta: "RPI Undergraduate Research &bull; Advisor: Prof. Onkar Sahni",
+    summary:
+      "Conducting aerodynamic performance and structural load analyses for the Siemens Project Angel Owl unmanned aerial vehicle. Integrates 2D section characterization, 3D full-wing panel/CFD modeling, and propulsion nacelle lofting.",
+    highlights: [
+      "Executed 2D airfoil and 3D wing load sweeps in Simcenter STAR-CCM+ and Flight Stream to map spanwise lift and bending moments.",
+      "Designed a preliminary Williams FJ44-4 turbofan engine nacelle in Siemens NX using digitized reference contours and Python spline scripts.",
+      "Post-processed surface pressure contours and vortex structures in ParaView for structural sizing handoff."
+    ],
+    specs: [
+      { label: "Platform", value: "Project Angel Owl Reconnaissance UAV" },
+      { label: "Propulsion Study", value: "Williams FJ44-4 Turbofan Nacelle Integration" },
+      { label: "Toolchain", value: "STAR-CCM+, Flight Stream, Siemens NX, ParaView" },
+      { label: "Asset Hook", value: "assets/angel_owl_nacelle.png (optional)" }
+    ]
+  },
+  nautilus: {
+    title: "Nautilus-Nemo — Neptune Atmospheric Entry Probe Architecture",
+    meta: "Spaceflight Mechanics &bull; Power &amp; Instrumentation Study",
+    summary:
+      "Conceptual mission and power-subsystem engineering study for a deep-atmosphere entry probe targeting Neptune, evaluating entry trajectories, primary battery chemistries, and radioisotope power sources.",
+    highlights: [
+      "Evaluated Pu-238, Sr-90, and Am-241 radioisotope thermoelectric/heating architectures alongside high-specific-energy primary cells.",
+      "Sized thermal and electrical power budgets for descent science instrumentation under high-g entry and cryogenic outer-planet conditions.",
+      "Propagated interplanetary transfer and entry corridor constraints in Python and Ansys STK."
+    ],
+    specs: [
+      { label: "Target Body", value: "Neptune Atmospheric Entry Corridor" },
+      { label: "Power Trades", value: "Pu-238 / Am-241 RPS + Primary Lithium Chemistries" },
+      { label: "Analysis Tools", value: "Python (NumPy/Matplotlib), Ansys STK" },
+      { label: "Asset Hook", value: "assets/nautilus_nemo_profile.png (optional)" }
+    ]
+  },
+  sf90: {
+    title: "2019 Ferrari SF90 Aerodynamics & Carbon-Composite DRS Wing",
+    meta: "Aerospace Structures &amp; Materials &bull; Fall 2025",
+    summary:
+      "Combined external CFD flow evaluation of the 2019 Ferrari SF90 Formula 1 geometry with structural beam-torsion modeling and physical fabrication of a composite Drag Reduction System (DRS) rear wing assembly.",
+    highlights: [
+      "Modeled external downforce and wake structures using OpenVSP, Siemens NX, and Autodesk CFD.",
+      "Developed a custom Python thin-walled beam shear and torsion toolkit to size spar placement and skin layup.",
+      "Manufactured a physical NGX-150 foam core and carbon-fiber composite DRS wing assembly."
+    ],
+    specs: [
+      { label: "Materials", value: "Carbon Fiber Prepreg / Wet Layup &amp; NGX-150 Core" },
+      { label: "Structural Code", value: "Custom Python Shear Flow &amp; Torsional Rigidity Solver" },
+      { label: "CAD / CFD", value: "Siemens NX, OpenVSP, Autodesk CFD" },
+      { label: "Asset Hook", value: "assets/sf90_drs_wing.png (optional)" }
+    ]
+  }
+};
 
-function makeCard(p, i){
-  const cover = p.gallery[0]?.src || '';
-  return `<article class="project-card" tabindex="0" role="button" aria-label="View ${p.title}" data-id="${p.id}">
-    <div class="project-image">${cover?`<img src="${cover}" alt="${p.title} project image" loading="lazy">`:''}<span class="project-index">PROJECT / ${String(i+1).padStart(2,'0')}</span></div>
-    <div class="project-body"><div class="project-meta">${p.eyebrow}</div><h3>${p.title}</h3><p>${p.summary}</p>
-    <div class="project-bottom"><span>${p.category.toUpperCase()} · PDF PAGES ${p.pages}</span><b>↗</b></div></div></article>`;
+function renderProject(key) {
+  const project = PROJECTS[key];
+  const viewer = document.getElementById("project-viewer");
+  if (!project || !viewer) return;
+
+  const highlightsHtml = project.highlights
+    .map((item) => `<li>${item}</li>`)
+    .join("");
+
+  const specsHtml = project.specs
+    .map((spec) => `<li><b>${spec.label}:</b> ${spec.value}</li>`)
+    .join("");
+
+  viewer.innerHTML = `
+    <div class="project-header">
+      <div class="project-title">${project.title}</div>
+      <div class="project-meta">${project.meta}</div>
+    </div>
+    <div class="project-grid">
+      <div>
+        <p>${project.summary}</p>
+        <ul>${highlightsHtml}</ul>
+      </div>
+      <div class="project-specs">
+        <h4>Technical Parameters</h4>
+        <ul>${specsHtml}</ul>
+      </div>
+    </div>
+  `;
 }
-function renderProjects(filter='All'){
-  const items=DATA.projects.filter(p=>filter==='All'||p.category===filter);
-  grid.innerHTML=items.length?items.map((p,i)=>makeCard(p,i)).join(''):'<div class="no-results">No projects in this category.</div>';
-  grid.querySelectorAll('.project-card').forEach(card=>{
-    const open=()=>openProject(card.dataset.id);
-    card.addEventListener('click',open);
-    card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+
+document.addEventListener("DOMContentLoaded", () => {
+  // Initialize default project tab
+  renderProject("naca4412");
+
+  // Tab click handlers
+  const tabs = document.querySelectorAll(".wiki-tab");
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((t) => {
+        t.classList.remove("active");
+        t.setAttribute("aria-selected", "false");
+      });
+      tab.classList.add("active");
+      tab.setAttribute("aria-selected", "true");
+      renderProject(tab.dataset.project);
+    });
   });
-}
-function openProject(id){
-  const p=DATA.projects.find(x=>x.id===id); if(!p)return;
-  const gallery=p.gallery||[];
-  modalContent.innerHTML=`<div class="section-kicker">${p.eyebrow}</div><h2 id="modalTitle">${p.title}</h2><p class="modal-lede">${p.summary}</p>
-    <div class="modal-columns"><div><h3>Contribution & engineering work</h3><ul>${p.highlights.map(x=>`<li>${x}</li>`).join('')}</ul></div>
-    <div><h3>Methods & tools</h3><div class="tool-pills">${p.tools.map(t=>`<span>${t}</span>`).join('')}</div><p class="modal-note">ORIGINAL PORTFOLIO PAGES ${p.pages}</p></div></div>
-    <h3>Project gallery</h3><div class="modal-gallery">${gallery.map((im,i)=>`<button data-gallery-index="${i}" aria-label="Enlarge project image ${i+1}"><img src="${im.src}" alt="${p.title} — image ${i+1}" loading="lazy"></button>`).join('')}</div>
-    <p class="modal-note">Images are retained from the source portfolio PDF. Select an image to enlarge it.</p>`;
-  modalContent.querySelectorAll('[data-gallery-index]').forEach(b=>b.addEventListener('click',()=>showViewer(gallery,Number(b.dataset.galleryIndex),p.title)));
-  modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
-}
-function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
-modal.querySelectorAll('[data-close]').forEach(x=>x.addEventListener('click',closeModal));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeViewer();}});
-function showViewer(gallery,index,title){currentGallery=gallery;currentImage=index;updateViewer(title);viewer.classList.add('open');viewer.setAttribute('aria-hidden','false');}
-function updateViewer(title='Portfolio image'){const item=currentGallery[currentImage];document.getElementById('viewerImage').src=item.src;document.getElementById('viewerImage').alt=title;document.getElementById('viewerCaption').textContent=`${title.toUpperCase()} · IMAGE ${currentImage+1} OF ${currentGallery.length}`;}
-function closeViewer(){viewer.classList.remove('open');viewer.setAttribute('aria-hidden','true');}
-document.getElementById('viewerClose').addEventListener('click',closeViewer);
-document.getElementById('viewerPrev').addEventListener('click',()=>{currentImage=(currentImage-1+currentGallery.length)%currentGallery.length;updateViewer();});
-document.getElementById('viewerNext').addEventListener('click',()=>{currentImage=(currentImage+1)%currentGallery.length;updateViewer();});
-viewer.addEventListener('click',e=>{if(e.target===viewer)closeViewer();});
 
-document.getElementById('filters').addEventListener('click',e=>{
-  const b=e.target.closest('[data-filter]');if(!b)return;
-  document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));renderProjects(b.dataset.filter);
+  // Collapsible Table of Contents
+  const tocToggle = document.getElementById("toc-toggle");
+  const tocList = document.getElementById("toc-list");
+  if (tocToggle && tocList) {
+    tocToggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isHidden = tocList.style.display === "none";
+      tocList.style.display = isHidden ? "block" : "none";
+      tocToggle.textContent = isHidden ? "hide" : "show";
+    });
+  }
 });
-const certNames=DATA.certificationNames;
-const certGrid=document.getElementById('certGrid');
-certGrid.innerHTML=DATA.certifications.map((im,i)=>`<article class="cert-card" tabindex="0" role="button" data-cert="${i}"><img src="${im.src}" alt="${certNames[i]||'Certification'}" loading="lazy"><p>${certNames[i]||'Certification document'}</p></article>`).join('');
-certGrid.querySelectorAll('[data-cert]').forEach(c=>{const open=()=>showViewer(DATA.certifications,Number(c.dataset.cert),certNames[Number(c.dataset.cert)]);c.addEventListener('click',open);c.addEventListener('keydown',e=>{if(e.key==='Enter')open();});});
-
-document.getElementById('themeToggle').addEventListener('click',()=>document.body.classList.toggle('dark'));
-const nav=document.getElementById('mainNav'), menu=document.getElementById('menuToggle');
-menu.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(opened));});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
-window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;document.getElementById('scrollProgress').style.width=(max>0?scrollY/max*100:0)+'%';},{passive:true});
-renderProjects();
-
