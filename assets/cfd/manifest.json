@@ -1,0 +1,569 @@
+[
+  {
+    "src": "assets/cfd/report-page-04-figure-01.png",
+    "page": 4,
+    "caption": "Figure 1 below.",
+    "width": 1324,
+    "height": 366
+  },
+  {
+    "src": "assets/cfd/report-page-05-figure-01.png",
+    "page": 5,
+    "caption": "Figure 2. HyperMesh CFD Material Properties Chart \u200b",
+    "width": 1358,
+    "height": 167
+  },
+  {
+    "src": "assets/cfd/report-page-07-figure-01.png",
+    "page": 7,
+    "caption": "Figure 3. HyperMesh CFD Physics Modeled Window (Turbulence Model Study) For the turbulence model comparison study, all other settings in the physics menu were left",
+    "width": 2048,
+    "height": 899
+  },
+  {
+    "src": "assets/cfd/report-page-08-figure-01.png",
+    "page": 8,
+    "caption": "Figure 4. HyperMesh CFD Physics Modeled Window (Transient Case) B.)\u200bBoundary Conditions:",
+    "width": 1115,
+    "height": 541
+  },
+  {
+    "src": "assets/cfd/report-page-09-figure-01.png",
+    "page": 9,
+    "caption": "Figure 5. Farfield Boundary Condition for 0\u00b0 Angle of Attack 9",
+    "width": 2048,
+    "height": 636
+  },
+  {
+    "src": "assets/cfd/report-page-10-figure-01.png",
+    "page": 10,
+    "caption": "Figure 6. Slip Boundary Condition on the +Z Face",
+    "width": 1284,
+    "height": 1481
+  },
+  {
+    "src": "assets/cfd/report-page-10-figure-02.png",
+    "page": 10,
+    "caption": "Figure 7. Wall/No-Slip Resolved Condition with Zero Wall Velocity on the Airfoil Surface",
+    "width": 2048,
+    "height": 1010
+  },
+  {
+    "src": "assets/cfd/report-page-12-figure-01.png",
+    "page": 12,
+    "caption": "Figure 8. Edge Layer Mesh Control Process \u200b",
+    "width": 753,
+    "height": 665
+  },
+  {
+    "src": "assets/cfd/report-page-13-figure-01.png",
+    "page": 13,
+    "caption": "Figure 9. Boundary Layer Mesh Control Process (M2) \u200b",
+    "width": 760,
+    "height": 670
+  },
+  {
+    "src": "assets/cfd/report-page-14-figure-01.png",
+    "page": 14,
+    "caption": "Figure 10. Box Refinement Zone Setup \u200b",
+    "width": 821,
+    "height": 604
+  },
+  {
+    "src": "assets/cfd/report-page-15-figure-01.png",
+    "page": 15,
+    "caption": "Figure 11. Box Refinement Zone Angling Process Used for Non-Zero AoAs \u200b",
+    "width": 1252,
+    "height": 612
+  },
+  {
+    "src": "assets/cfd/report-page-15-figure-02.png",
+    "page": 15,
+    "caption": "Figure 12. Leading Edge Cylindrical Refinement Zone Setup 15",
+    "width": 749,
+    "height": 435
+  },
+  {
+    "src": "assets/cfd/report-page-16-figure-01.png",
+    "page": 16,
+    "caption": "Figure 13. Trailing Edge Cylindrical Refinement Zone Setup \u200b",
+    "width": 959,
+    "height": 751
+  },
+  {
+    "src": "assets/cfd/report-page-17-figure-01.png",
+    "page": 17,
+    "caption": "Figure 14. Extrusion Process for Mesh Setup \u200b",
+    "width": 775,
+    "height": 661
+  },
+  {
+    "src": "assets/cfd/report-page-17-figure-02.png",
+    "page": 17,
+    "caption": "Figure 15. M2 Mesh of NACA 4412 Airfoil at 0 AoA",
+    "width": 1919,
+    "height": 834
+  },
+  {
+    "src": "assets/cfd/report-page-20-figure-01.png",
+    "page": 20,
+    "caption": "Figure 16. Default Solution Advancement Criteria Used",
+    "width": 585,
+    "height": 303
+  },
+  {
+    "src": "assets/cfd/report-page-22-figure-01.png",
+    "page": 22,
+    "caption": "Figure 17 Normal and Axial Forces at an Angle of Attack of -4\u00b0, Re = 4.8e6 (SST) 22",
+    "width": 1605,
+    "height": 1348
+  },
+  {
+    "src": "assets/cfd/report-page-23-figure-01.png",
+    "page": 23,
+    "caption": "Figure 18 Pressure Gradient at an Angle of Attack of -4\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1115
+  },
+  {
+    "src": "assets/cfd/report-page-23-figure-02.png",
+    "page": 23,
+    "caption": "Figure 19 Velocity Gradient at an Angle of Attack of -4\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1125
+  },
+  {
+    "src": "assets/cfd/report-page-24-figure-01.png",
+    "page": 24,
+    "caption": "Figure 20 Normal and Axial Forces at an Angle of Attack of 0\u00b0, Re = 4.8e6 (SST)",
+    "width": 1574,
+    "height": 1323
+  },
+  {
+    "src": "assets/cfd/report-page-24-figure-02.png",
+    "page": 24,
+    "caption": "Figure 21 Pressure Gradient at an Angle of Attack of 0\u00b0, Re = 4.8e6 (SST) 24",
+    "width": 2048,
+    "height": 1123
+  },
+  {
+    "src": "assets/cfd/report-page-25-figure-01.png",
+    "page": 25,
+    "caption": "Figure 22 Velocity Gradient at an Angle of Attack of 0\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1116
+  },
+  {
+    "src": "assets/cfd/report-page-25-figure-02.png",
+    "page": 25,
+    "caption": "Embedded report figure, PDF page 25",
+    "width": 1586,
+    "height": 1332
+  },
+  {
+    "src": "assets/cfd/report-page-26-figure-01.png",
+    "page": 26,
+    "caption": "Figure 23 Normal and Axial Forces at an Angle of Attack of 4\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1120
+  },
+  {
+    "src": "assets/cfd/report-page-26-figure-02.png",
+    "page": 26,
+    "caption": "Figure 24 Pressure Gradient at an Angle of Attack of 4\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1120
+  },
+  {
+    "src": "assets/cfd/report-page-27-figure-01.png",
+    "page": 27,
+    "caption": "Figure 26 Normal and Axial Forces at an Angle of Attack of 8\u00b0, Re = 4.8e6 (SST)",
+    "width": 1544,
+    "height": 1328
+  },
+  {
+    "src": "assets/cfd/report-page-27-figure-02.png",
+    "page": 27,
+    "caption": "Figure 27 Pressure Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (SST) 27",
+    "width": 2048,
+    "height": 1119
+  },
+  {
+    "src": "assets/cfd/report-page-28-figure-01.png",
+    "page": 28,
+    "caption": "Figure 28 Velocity Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1109
+  },
+  {
+    "src": "assets/cfd/report-page-28-figure-02.png",
+    "page": 28,
+    "caption": "Figure 29 Normal and Axial Forces at an Angle of Attack of 12\u00b0, Re = 4.8e6 (SST) 28",
+    "width": 1608,
+    "height": 1332
+  },
+  {
+    "src": "assets/cfd/report-page-29-figure-01.png",
+    "page": 29,
+    "caption": "Figure 30 Pressure Gradient at an Angle of Attack of 12\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1113
+  },
+  {
+    "src": "assets/cfd/report-page-29-figure-02.png",
+    "page": 29,
+    "caption": "Figure 31 Velocity Gradient at an Angle of Attack of 12\u00b0, Re = 4.8e6 (SST)",
+    "width": 2048,
+    "height": 1121
+  },
+  {
+    "src": "assets/cfd/report-page-30-figure-01.png",
+    "page": 30,
+    "caption": "Figure 32 and Polar Chart for SST Simulations [5]",
+    "width": 1712,
+    "height": 705
+  },
+  {
+    "src": "assets/cfd/report-page-32-figure-01.png",
+    "page": 32,
+    "caption": "Figure 33 Normal and Axial Forces at an Angle of Attack of -4\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 702,
+    "height": 695
+  },
+  {
+    "src": "assets/cfd/report-page-32-figure-02.png",
+    "page": 32,
+    "caption": "Figure 34 Pressure Gradient at an Angle of Attack of -4\u00b0, Re = 4.8e6 (K-Omega) 32",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-33-figure-01.png",
+    "page": 33,
+    "caption": "Figure 35 Velocity Gradient at an Angle of Attack of -4\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-33-figure-02.png",
+    "page": 33,
+    "caption": "Figure 36 Normal and Axial Forces at an Angle of Attack of 0\u00b0, Re = 4.8e6 (K-Omega) 33",
+    "width": 726,
+    "height": 707
+  },
+  {
+    "src": "assets/cfd/report-page-34-figure-01.png",
+    "page": 34,
+    "caption": "Figure 37 Pressure Gradient at an Angle of Attack of 0\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-34-figure-02.png",
+    "page": 34,
+    "caption": "Figure 38 Velocity Gradient at an Angle of Attack of 0\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-35-figure-01.png",
+    "page": 35,
+    "caption": "Figure 39 Normal and Axial Forces at an Angle of Attack of 4\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 705,
+    "height": 705
+  },
+  {
+    "src": "assets/cfd/report-page-35-figure-02.png",
+    "page": 35,
+    "caption": "Figure 40 Pressure Gradient at an Angle of Attack of 4\u00b0, Re = 4.8e6 (K-Omega) 35",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-36-figure-01.png",
+    "page": 36,
+    "caption": "Figure 41 Velocity Gradient at an Angle of Attack of 4\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-36-figure-02.png",
+    "page": 36,
+    "caption": "Figure 42 Normal and Axial Forces at an Angle of Attack of 8\u00b0, Re = 4.8e6 (K-Omega) 36",
+    "width": 735,
+    "height": 713
+  },
+  {
+    "src": "assets/cfd/report-page-37-figure-01.png",
+    "page": 37,
+    "caption": "Figure 43 Pressure Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-37-figure-02.png",
+    "page": 37,
+    "caption": "Figure 44 Velocity Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-38-figure-01.png",
+    "page": 38,
+    "caption": "Figure 45 Normal and Axial Forces at an Angle of Attack of 12\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 727,
+    "height": 714
+  },
+  {
+    "src": "assets/cfd/report-page-38-figure-02.png",
+    "page": 38,
+    "caption": "Figure 46 Pressure Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (K-Omega) 38",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-39-figure-01.png",
+    "page": 39,
+    "caption": "Figure 47 Velocity Gradient at an Angle of Attack of 12\u00b0, Re = 4.8e6 (K-Omega)",
+    "width": 1538,
+    "height": 837
+  },
+  {
+    "src": "assets/cfd/report-page-40-figure-01.png",
+    "page": 40,
+    "caption": "Figure 48 and Polar Chart for K-Omega Simulations [5]",
+    "width": 1728,
+    "height": 720
+  },
+  {
+    "src": "assets/cfd/report-page-42-figure-01.png",
+    "page": 42,
+    "caption": "Figure 49 Normal and Axial Forces at an Angle of Attack of -4\u00b0, Re = 4.8e6 (Std. K-Epsilon) 42",
+    "width": 1256,
+    "height": 1110
+  },
+  {
+    "src": "assets/cfd/report-page-43-figure-01.png",
+    "page": 43,
+    "caption": "Figure 50 Pressure Gradient at an Angle of Attack of -4\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1121
+  },
+  {
+    "src": "assets/cfd/report-page-43-figure-02.png",
+    "page": 43,
+    "caption": "Figure 51 Velocity Gradient at an Angle of Attack of -4\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1126
+  },
+  {
+    "src": "assets/cfd/report-page-44-figure-01.png",
+    "page": 44,
+    "caption": "Figure 52 Normal and Axial Forces at an Angle of Attack of 0\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 1247,
+    "height": 1099
+  },
+  {
+    "src": "assets/cfd/report-page-44-figure-02.png",
+    "page": 44,
+    "caption": "Figure 53 Pressure Gradient at an Angle of Attack of 0\u00b0, Re = 4.8e6 (Std. K-Epsilon) 44",
+    "width": 2048,
+    "height": 1127
+  },
+  {
+    "src": "assets/cfd/report-page-45-figure-01.png",
+    "page": 45,
+    "caption": "Figure 54 Velocity Gradient at an Angle of Attack of 0\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1127
+  },
+  {
+    "src": "assets/cfd/report-page-46-figure-01.png",
+    "page": 46,
+    "caption": "Figure 55 Normal and Axial Forces at an Angle of Attack of 4\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 1248,
+    "height": 1088
+  },
+  {
+    "src": "assets/cfd/report-page-46-figure-02.png",
+    "page": 46,
+    "caption": "Figure 56 Pressure Gradient at an Angle of Attack of 4\u00b0, Re = 4.8e6 (Std. K-Epsilon) 46",
+    "width": 2048,
+    "height": 1116
+  },
+  {
+    "src": "assets/cfd/report-page-47-figure-01.png",
+    "page": 47,
+    "caption": "Figure 57 Velocity Gradient at an Angle of Attack of 4\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1127
+  },
+  {
+    "src": "assets/cfd/report-page-47-figure-02.png",
+    "page": 47,
+    "caption": "Figure 58 Normal and Axial Forces at an Angle of Attack of 8\u00b0, Re = 4.8e6 (Std. K-Epsilon) 47",
+    "width": 1236,
+    "height": 1092
+  },
+  {
+    "src": "assets/cfd/report-page-48-figure-01.png",
+    "page": 48,
+    "caption": "Figure 59 Pressure Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1121
+  },
+  {
+    "src": "assets/cfd/report-page-48-figure-02.png",
+    "page": 48,
+    "caption": "Figure 60 Velocity Gradient at an Angle of Attack of 8\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1124
+  },
+  {
+    "src": "assets/cfd/report-page-49-figure-01.png",
+    "page": 49,
+    "caption": "Figure 61 Normal and Axial Forces at an Angle of Attack of 12\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 1241,
+    "height": 1094
+  },
+  {
+    "src": "assets/cfd/report-page-49-figure-02.png",
+    "page": 49,
+    "caption": "Figure 62 Pressure Gradient at an Angle of Attack of 12\u00b0, Re = 4.8e6 (Std. K-Epsilon) 49",
+    "width": 2048,
+    "height": 1117
+  },
+  {
+    "src": "assets/cfd/report-page-50-figure-01.png",
+    "page": 50,
+    "caption": "Figure 63 Velocity Gradient at an Angle of Attack of 12\u00b0, Re = 4.8e6 (Std. K-Epsilon)",
+    "width": 2048,
+    "height": 1119
+  },
+  {
+    "src": "assets/cfd/report-page-51-figure-01.png",
+    "page": 51,
+    "caption": "Figure 64 and Polar Chart for Std. K-Epsilon Simulations [5]",
+    "width": 1728,
+    "height": 720
+  },
+  {
+    "src": "assets/cfd/report-page-55-figure-01.png",
+    "page": 55,
+    "caption": "Figure 65 Transient Simulation Starting Conditions Across Frames 3, 5, 7, and 9 \u200b",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "src": "assets/cfd/report-page-56-figure-01.png",
+    "page": 56,
+    "caption": "Figure 66 Stall Transient Simulation Normal Force (N) vs. Simulation Time (s)",
+    "width": 1536,
+    "height": 832
+  },
+  {
+    "src": "assets/cfd/report-page-56-figure-02.png",
+    "page": 56,
+    "caption": "Figure 67 Stall Transient Simulation Axial Force (N) vs. Simulation Time (s) \u200b",
+    "width": 1536,
+    "height": 832
+  },
+  {
+    "src": "assets/cfd/report-page-57-figure-01.png",
+    "page": 57,
+    "caption": "Figure 68 Visualization of Selected Normal Force Range With Resulting Statistics",
+    "width": 1532,
+    "height": 751
+  },
+  {
+    "src": "assets/cfd/report-page-57-figure-02.png",
+    "page": 57,
+    "caption": "Figure 69 Visualization of Selected Axial Force Data Range 57",
+    "width": 1531,
+    "height": 832
+  },
+  {
+    "src": "assets/cfd/report-page-58-figure-01.png",
+    "page": 58,
+    "caption": "Figure 70 Axial Force Statistics From Selected Data Range Substituting the average normal and axial values into Equation 11 and Equation 12 with",
+    "width": 798,
+    "height": 683
+  },
+  {
+    "src": "assets/cfd/report-page-59-figure-01.png",
+    "page": 59,
+    "caption": "Figure 71 below shows the oscillations in the normal force across a small time scale after the point at which periodic equilibrium is achieved, with the average normal force of 729.9 N",
+    "width": 1536,
+    "height": 832
+  },
+  {
+    "src": "assets/cfd/report-page-60-figure-01.png",
+    "page": 60,
+    "caption": "Figure 72 below to visualize the process of vortex shedding within periodic equilibrium. Since a frame was saved every 10 time steps, the figure likely represents the",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "src": "assets/cfd/report-page-64-figure-01.png",
+    "page": 64,
+    "caption": "Embedded report figure, PDF page 64",
+    "width": 1712,
+    "height": 1886
+  },
+  {
+    "src": "assets/cfd/report-page-65-figure-01.png",
+    "page": 65,
+    "caption": "Embedded report figure, PDF page 65",
+    "width": 1701,
+    "height": 1832
+  },
+  {
+    "src": "assets/cfd/report-page-66-figure-01.png",
+    "page": 66,
+    "caption": "Embedded report figure, PDF page 66",
+    "width": 2048,
+    "height": 1344
+  },
+  {
+    "src": "assets/cfd/report-page-67-figure-01.png",
+    "page": 67,
+    "caption": "Embedded report figure, PDF page 67",
+    "width": 1508,
+    "height": 1880
+  },
+  {
+    "src": "assets/cfd/report-page-67-figure-02.png",
+    "page": 67,
+    "caption": "Embedded report figure, PDF page 67",
+    "width": 1993,
+    "height": 1493
+  },
+  {
+    "src": "assets/cfd/report-page-68-figure-01.png",
+    "page": 68,
+    "caption": "Embedded report figure, PDF page 68",
+    "width": 1741,
+    "height": 445
+  },
+  {
+    "src": "assets/cfd/report-page-69-figure-01.png",
+    "page": 69,
+    "caption": "Embedded report figure, PDF page 69",
+    "width": 655,
+    "height": 656
+  },
+  {
+    "src": "assets/cfd/report-page-69-figure-02.png",
+    "page": 69,
+    "caption": "Embedded report figure, PDF page 69",
+    "width": 663,
+    "height": 650
+  },
+  {
+    "src": "assets/cfd/report-page-70-figure-01.png",
+    "page": 70,
+    "caption": "Embedded report figure, PDF page 70",
+    "width": 1540,
+    "height": 837
+  }
+]
